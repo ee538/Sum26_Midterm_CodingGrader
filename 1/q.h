@@ -1,6 +1,7 @@
 #include <iostream>
 #include <map>
 #include <string>
+#include <vector>
 
 // TODO: Implement the following functions in q.cc
 //-----------------------------------------------------------------------------
